@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" width="420" height="300" role="img" aria-label="Atividade e sequência">
+  <title>Atividade e sequência</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a0a0a"/>
+      <stop offset="1" stop-color="#151515"/>
+    </linearGradient>
+  </defs>
+  <rect x=".75" y=".75" width="418.5" height="298.5" rx="18" fill="url(#bg)" stroke="#3a3a3a" stroke-width="1.5"/>
+  <g font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace">
+    <text x="24" y="40" font-size="18" font-weight="700" fill="#2dd4bf">Atividade e sequência</text>
+    <text x="24" y="60" font-size="12" fill="#9a9a9a">Últimos 12 meses</text>
+<text x="24" y="102" font-size="30" font-weight="700" fill="#5a5a5a">—</text>
+<text x="24" y="124" font-size="12" fill="#d4d4d4">Contribuições</text>
+<text x="150" y="102" font-size="30" font-weight="700" fill="#5a5a5a">—</text>
+<text x="150" y="124" font-size="12" fill="#d4d4d4">Sequência atual</text>
+<text x="276" y="102" font-size="30" font-weight="700" fill="#5a5a5a">—</text>
+<text x="276" y="124" font-size="12" fill="#d4d4d4">Maior sequência</text>
+<line x1="24" y1="249" x2="396" y2="249" stroke="#2a2a2a" stroke-width="1"/>
+<rect x="30.5" y="245.0" width="18" height="3.0" rx="3" fill="#262626"/>
+<text x="39.5" y="266" font-size="11" fill="#9a9a9a" text-anchor="middle">jan</text>
+<rect x="61.5" y="245.0" width="18" height="3.0" rx="3" fill="#262626"/>
+<text x="70.5" y="266" font-size="11" fill="#9a9a9a" text-anchor="middle">fev</text>
+<rect x="92.5" y="245.0" width="18" height="3.0" rx="3" fill="#262626"/>
+<text x="101.5" y="266" font-size="11" fill="#9a9a9a" text-anchor="middle">mar</text>
+<rect x="123.5" y="245.0" width="18" height="3.0" rx="3" fill="#262626"/>
+<text x="132.5" y="266" font-size="11" fill="#9a9a9a" text-anchor="middle">abr</text>
+<rect x="154.5" y="245.0" width="18" height="3.0" rx="3" fill="#262626"/>
+<text x="163.5" y="266" font-size="11" fill="#9a9a9a" text-anchor="middle">mai</text>
+<rect x="185.5" y="245.0" width="18" height="3.0" rx="3" fill="#262626"/>
+<text x="194.5" y="266" font-size="11" fill="#9a9a9a" text-anchor="middle">jun</text>
+<rect x="216.5" y="245.0" width="18" height="3.0" rx="3" fill="#262626"/>
+<text x="225.5" y="266" font-size="11" fill="#9a9a9a" text-anchor="middle">jul</text>
+<rect x="247.5" y="245.0" width="18" height="3.0" rx="3" fill="#262626"/>
+<text x="256.5" y="266" font-size="11" fill="#9a9a9a" text-anchor="middle">ago</text>
+<rect x="278.5" y="245.0" width="18" height="3.0" rx="3" fill="#262626"/>
+<text x="287.5" y="266" font-size="11" fill="#9a9a9a" text-anchor="middle">set</text>
+<rect x="309.5" y="245.0" width="18" height="3.0" rx="3" fill="#262626"/>
+<text x="318.5" y="266" font-size="11" fill="#9a9a9a" text-anchor="middle">out</text>
+<rect x="340.5" y="245.0" width="18" height="3.0" rx="3" fill="#262626"/>
+<text x="349.5" y="266" font-size="11" fill="#9a9a9a" text-anchor="middle">nov</text>
+<rect x="371.5" y="245.0" width="18" height="3.0" rx="3" fill="#262626"/>
+<text x="380.5" y="266" font-size="11" fill="#9a9a9a" text-anchor="middle">dez</text>
+<text x="24" y="288" font-size="12" fill="#9a9a9a">Aguardando a primeira atualização</text>
+  </g>
+</svg>
